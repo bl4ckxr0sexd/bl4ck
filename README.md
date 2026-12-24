@@ -558,8 +558,8 @@ Thank you to everyone who has contributed to Breeze.
 <a href="https://github.com/ToddHebebrand"><img src="https://avatars.githubusercontent.com/u/8375744?v=4&amp;s=128" width="64" height="64" alt="ToddHebebrand" title="ToddHebebrand (@ToddHebebrand)" /></a>
 <a href="https://github.com/bdunncompany"><img src="https://avatars.githubusercontent.com/u/17571793?v=4&amp;s=128" width="64" height="64" alt="bdunncompany" title="bdunncompany (@bdunncompany)" /></a>
 <a href="https://github.com/JonathanPitre"><img src="https://avatars.githubusercontent.com/u/15003329?v=4&amp;s=128" width="64" height="64" alt="JonathanPitre" title="JonathanPitre (@JonathanPitre)" /></a>
-<a href="https://github.com/fabicarvano"><img src="https://avatars.githubusercontent.com/u/205927015?v=4&amp;s=128" width="64" height="64" alt="fabicarvano" title="fabicarvano (@fabicarvano)" /></a>
 <a href="https://github.com/lennonflima"><img src="https://avatars.githubusercontent.com/u/62125964?v=4&amp;s=128" width="64" height="64" alt="lennonflima" title="lennonflima (@lennonflima)" /></a>
+<a href="https://github.com/fabicarvano"><img src="https://avatars.githubusercontent.com/u/205927015?v=4&amp;s=128" width="64" height="64" alt="fabicarvano" title="fabicarvano (@fabicarvano)" /></a>
 <a href="https://github.com/jeffharlan"><img src="https://avatars.githubusercontent.com/u/135848464?v=4&amp;s=128" width="64" height="64" alt="jeffharlan" title="jeffharlan (@jeffharlan)" /></a>
 <a href="https://github.com/Bbomby"><img src="https://avatars.githubusercontent.com/u/68076953?v=4&amp;s=128" width="64" height="64" alt="Bbomby" title="Bbomby (@Bbomby)" /></a>
 <a href="https://github.com/jay23606"><img src="https://avatars.githubusercontent.com/u/4602056?v=4&amp;s=128" width="64" height="64" alt="jay23606" title="jay23606 (@jay23606)" /></a>
@@ -572,12 +572,12 @@ Thank you to everyone who has contributed to Breeze.
 <a href="https://github.com/mvthul"><img src="https://avatars.githubusercontent.com/u/53946558?v=4&amp;s=128" width="64" height="64" alt="mvthul" title="mvthul (@mvthul)" /></a>
 <a href="https://github.com/sr1k3sh"><img src="https://avatars.githubusercontent.com/u/45138040?v=4&amp;s=128" width="64" height="64" alt="sr1k3sh" title="sr1k3sh (@sr1k3sh)" /></a>
 <a href="https://github.com/bgatestmg"><img src="https://avatars.githubusercontent.com/u/153768976?v=4&amp;s=128" width="64" height="64" alt="bgatestmg" title="bgatestmg (@bgatestmg)" /></a>
-<a href="https://github.com/nabeelbaghoor"><img src="https://avatars.githubusercontent.com/u/60441195?v=4&amp;s=128" width="64" height="64" alt="nabeelbaghoor" title="nabeelbaghoor (@nabeelbaghoor)" /></a>
 <a href="https://github.com/Jerbear420"><img src="https://avatars.githubusercontent.com/u/7896053?v=4&amp;s=128" width="64" height="64" alt="Jerbear420" title="Jerbear420 (@Jerbear420)" /></a>
+<a href="https://github.com/nabeelbaghoor"><img src="https://avatars.githubusercontent.com/u/60441195?v=4&amp;s=128" width="64" height="64" alt="nabeelbaghoor" title="nabeelbaghoor (@nabeelbaghoor)" /></a>
+<a href="https://github.com/cheatdroit"><img src="https://avatars.githubusercontent.com/u/56904432?v=4&amp;s=128" width="64" height="64" alt="cheatdroit" title="cheatdroit (@cheatdroit)" /></a>
 <a href="https://github.com/MikeFTV"><img src="https://avatars.githubusercontent.com/u/120562221?v=4&amp;s=128" width="64" height="64" alt="MikeFTV" title="MikeFTV (@MikeFTV)" /></a>
 <a href="https://github.com/ODC-JR"><img src="https://avatars.githubusercontent.com/u/199662328?v=4&amp;s=128" width="64" height="64" alt="ODC-JR" title="ODC-JR (@ODC-JR)" /></a>
 <a href="https://github.com/cehaho"><img src="https://avatars.githubusercontent.com/u/56485277?v=4&amp;s=128" width="64" height="64" alt="cehaho" title="cehaho (@cehaho)" /></a>
-<a href="https://github.com/cheatdroit"><img src="https://avatars.githubusercontent.com/u/56904432?v=4&amp;s=128" width="64" height="64" alt="cheatdroit" title="cheatdroit (@cheatdroit)" /></a>
 <a href="https://github.com/Jay-Starlux"><img src="https://avatars.githubusercontent.com/u/122799880?v=4&amp;s=128" width="64" height="64" alt="Jay-Starlux" title="Jay-Starlux (@Jay-Starlux)" /></a>
 <a href="https://github.com/Rutonzu"><img src="https://avatars.githubusercontent.com/u/369541893?v=4&amp;s=128" width="64" height="64" alt="Rutonzu" title="Rutonzu (@Rutonzu)" /></a>
 <a href="https://github.com/aayush-ashok"><img src="https://avatars.githubusercontent.com/u/54711854?v=4&amp;s=128" width="64" height="64" alt="aayush-ashok" title="aayush-ashok (@aayush-ashok)" /></a>
@@ -589,6 +589,7 @@ Thank you to everyone who has contributed to Breeze.
 <a href="https://github.com/JayDawgZA"><img src="https://avatars.githubusercontent.com/u/278054780?v=4&amp;s=128" width="64" height="64" alt="JayDawgZA" title="JayDawgZA (@JayDawgZA)" /></a>
 <a href="https://github.com/TariQMah"><img src="https://avatars.githubusercontent.com/u/21140774?v=4&amp;s=128" width="64" height="64" alt="TariQMah" title="TariQMah (@TariQMah)" /></a>
 <a href="https://github.com/licahoratiu"><img src="https://avatars.githubusercontent.com/u/30364687?v=4&amp;s=128" width="64" height="64" alt="licahoratiu" title="licahoratiu (@licahoratiu)" /></a>
+<a href="https://github.com/dovetechnow"><img src="https://avatars.githubusercontent.com/u/149896534?v=4&amp;s=128" width="64" height="64" alt="dovetechnow" title="dovetechnow (@dovetechnow)" /></a>
 <a href="https://github.com/travroo321"><img src="https://avatars.githubusercontent.com/u/39356748?v=4&amp;s=128" width="64" height="64" alt="travroo321" title="travroo321 (@travroo321)" /></a>
 <!-- contributors:end -->
 
