@@ -589,6 +589,7 @@ Thank you to everyone who has contributed to Breeze.
 <a href="https://github.com/JayDawgZA"><img src="https://avatars.githubusercontent.com/u/278054780?v=4&amp;s=128" width="64" height="64" alt="JayDawgZA" title="JayDawgZA (@JayDawgZA)" /></a>
 <a href="https://github.com/TariQMah"><img src="https://avatars.githubusercontent.com/u/21140774?v=4&amp;s=128" width="64" height="64" alt="TariQMah" title="TariQMah (@TariQMah)" /></a>
 <a href="https://github.com/licahoratiu"><img src="https://avatars.githubusercontent.com/u/30364687?v=4&amp;s=128" width="64" height="64" alt="licahoratiu" title="licahoratiu (@licahoratiu)" /></a>
+<a href="https://github.com/dirtyvanity"><img src="https://avatars.githubusercontent.com/u/274949082?v=4&amp;s=128" width="64" height="64" alt="dirtyvanity" title="dirtyvanity (@dirtyvanity)" /></a>
 <a href="https://github.com/dovetechnow"><img src="https://avatars.githubusercontent.com/u/149896534?v=4&amp;s=128" width="64" height="64" alt="dovetechnow" title="dovetechnow (@dovetechnow)" /></a>
 <a href="https://github.com/travroo321"><img src="https://avatars.githubusercontent.com/u/39356748?v=4&amp;s=128" width="64" height="64" alt="travroo321" title="travroo321 (@travroo321)" /></a>
 <!-- contributors:end -->
