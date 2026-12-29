@@ -561,10 +561,10 @@ Thank you to everyone who has contributed to Breeze.
 <a href="https://github.com/lennonflima"><img src="https://avatars.githubusercontent.com/u/62125964?v=4&amp;s=128" width="64" height="64" alt="lennonflima" title="lennonflima (@lennonflima)" /></a>
 <a href="https://github.com/fabicarvano"><img src="https://avatars.githubusercontent.com/u/205927015?v=4&amp;s=128" width="64" height="64" alt="fabicarvano" title="fabicarvano (@fabicarvano)" /></a>
 <a href="https://github.com/jeffharlan"><img src="https://avatars.githubusercontent.com/u/135848464?v=4&amp;s=128" width="64" height="64" alt="jeffharlan" title="jeffharlan (@jeffharlan)" /></a>
+<a href="https://github.com/broscr"><img src="https://avatars.githubusercontent.com/u/31374169?v=4&amp;s=128" width="64" height="64" alt="broscr" title="broscr (@broscr)" /></a>
 <a href="https://github.com/Bbomby"><img src="https://avatars.githubusercontent.com/u/68076953?v=4&amp;s=128" width="64" height="64" alt="Bbomby" title="Bbomby (@Bbomby)" /></a>
 <a href="https://github.com/jay23606"><img src="https://avatars.githubusercontent.com/u/4602056?v=4&amp;s=128" width="64" height="64" alt="jay23606" title="jay23606 (@jay23606)" /></a>
 <a href="https://github.com/ramphex"><img src="https://avatars.githubusercontent.com/u/43665314?v=4&amp;s=128" width="64" height="64" alt="ramphex" title="ramphex (@ramphex)" /></a>
-<a href="https://github.com/broscr"><img src="https://avatars.githubusercontent.com/u/31374169?v=4&amp;s=128" width="64" height="64" alt="broscr" title="broscr (@broscr)" /></a>
 <a href="https://github.com/PJF16"><img src="https://avatars.githubusercontent.com/u/1500446?v=4&amp;s=128" width="64" height="64" alt="PJF16" title="PJF16 (@PJF16)" /></a>
 <a href="https://github.com/FRONTRANGEHEALTHIT"><img src="https://avatars.githubusercontent.com/u/271958509?v=4&amp;s=128" width="64" height="64" alt="FRONTRANGEHEALTHIT" title="FRONTRANGEHEALTHIT (@FRONTRANGEHEALTHIT)" /></a>
 <a href="https://github.com/advenimus"><img src="https://avatars.githubusercontent.com/u/102630001?v=4&amp;s=128" width="64" height="64" alt="advenimus" title="advenimus (@advenimus)" /></a>
@@ -589,11 +589,13 @@ Thank you to everyone who has contributed to Breeze.
 <a href="https://github.com/obsidiangroup"><img src="https://avatars.githubusercontent.com/u/54423468?v=4&amp;s=128" width="64" height="64" alt="obsidiangroup" title="obsidiangroup (@obsidiangroup)" /></a>
 <a href="https://github.com/LewisLosa"><img src="https://avatars.githubusercontent.com/u/95869100?v=4&amp;s=128" width="64" height="64" alt="LewisLosa" title="LewisLosa (@LewisLosa)" /></a>
 <a href="https://github.com/JayDawgZA"><img src="https://avatars.githubusercontent.com/u/278054780?v=4&amp;s=128" width="64" height="64" alt="JayDawgZA" title="JayDawgZA (@JayDawgZA)" /></a>
+<a href="https://github.com/therajchhetri"><img src="https://avatars.githubusercontent.com/u/72314190?v=4&amp;s=128" width="64" height="64" alt="therajchhetri" title="therajchhetri (@therajchhetri)" /></a>
 <a href="https://github.com/rxxkie-git"><img src="https://avatars.githubusercontent.com/u/141060293?v=4&amp;s=128" width="64" height="64" alt="rxxkie-git" title="rxxkie-git (@rxxkie-git)" /></a>
 <a href="https://github.com/TariQMah"><img src="https://avatars.githubusercontent.com/u/21140774?v=4&amp;s=128" width="64" height="64" alt="TariQMah" title="TariQMah (@TariQMah)" /></a>
 <a href="https://github.com/licahoratiu"><img src="https://avatars.githubusercontent.com/u/30364687?v=4&amp;s=128" width="64" height="64" alt="licahoratiu" title="licahoratiu (@licahoratiu)" /></a>
 <a href="https://github.com/dirtyvanity"><img src="https://avatars.githubusercontent.com/u/274949082?v=4&amp;s=128" width="64" height="64" alt="dirtyvanity" title="dirtyvanity (@dirtyvanity)" /></a>
 <a href="https://github.com/dovetechnow"><img src="https://avatars.githubusercontent.com/u/149896534?v=4&amp;s=128" width="64" height="64" alt="dovetechnow" title="dovetechnow (@dovetechnow)" /></a>
+<a href="https://github.com/itms-markshaw"><img src="https://avatars.githubusercontent.com/u/61953363?v=4&amp;s=128" width="64" height="64" alt="itms-markshaw" title="itms-markshaw (@itms-markshaw)" /></a>
 <a href="https://github.com/travroo321"><img src="https://avatars.githubusercontent.com/u/39356748?v=4&amp;s=128" width="64" height="64" alt="travroo321" title="travroo321 (@travroo321)" /></a>
 <!-- contributors:end -->
 
